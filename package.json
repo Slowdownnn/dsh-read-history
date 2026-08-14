@@ -1,6 +1,6 @@
 {
   "name": "dsh-read-history",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Import Claude Code / Codex CLI conversation history into DeepSeek Harness (DSH): each conversation becomes a native DSH session under its original workspace.",
   "type": "module",
   "main": "lib/index.js",
