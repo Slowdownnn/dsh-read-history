@@ -1,0 +1,13 @@
+# npm pack 产物（发布用 tarball，不入库）
+*.tgz
+
+# 依赖
+node_modules/
+
+# 转写/索引目录（运行时生成）
+.dsh-history/
+
+# 系统/编辑器
+.DS_Store
+Thumbs.db
+*.log
